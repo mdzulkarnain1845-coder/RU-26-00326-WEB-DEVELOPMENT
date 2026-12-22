@@ -1,0 +1,62 @@
+*{
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 20px;
+    background-color: #eef2f7;
+    font-family: Arial, sans-serif;
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.student-card {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 520px;
+    background-color: #ffffff;
+    border: 2px solid #cbd5e1;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 20px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.student-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+.student-photo {
+    width: 110px;
+    height: 110px;
+    object-fit: cover;
+    border: 2px solid #1e3a8a;
+    border-radius: 8px;
+}
+
+.student-info h2 {
+    margin: 0 0 8px 0;
+    color: #1e3a8a;
+}
+
+.student-info p {
+    margin: 4px 0;
+    color: #334155;
+}
+
+@media (max-width: 600px) {
+    .student-card {
+        flex-direction: column;
+        text-align: center;
+        width: 100%;
+        margin: 10px;
+        padding: 16px;
+    }
+}
