@@ -41,11 +41,11 @@ Design and Deploy a Personal Portfolio Website.
 
 Repository Structure
 
-- Unit-1/
-- Unit-2/
-- Unit-3/
-- Unit-4/
-- Unit-5/
+- Unit-1
+- Unit-2
+- Unit-3
+- Unit-4
+- Unit-5
 
 Submission
 
